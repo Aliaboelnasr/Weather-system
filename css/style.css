@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1E202B;
+}
+
+.card {
+    width: 90%;
+    max-width: 470px;
+    background-color: #1E202B;
+    color: #75755D;
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+}
+
+.search {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2C2F3E;
+}
+
+.search input {
+    background-color: #2C2F3E;
+    color: #75755D;
+    padding: 10px 20px;
+    height: 60px;
+    border-radius: 30px;
+    flex: 1;
+    margin-right: 16px;
+    font-size: 18px;
+    border: 0;
+    outline: 0;
+}
+
+.weather-icon {
+    width: 170px;
+    margin-top: 30px
+}
+
+.weather h1 {
+    font-size: 80px;
+    font-weight: 500;
+
+}
+
+.weather h2 {
+    font-size: 45px;
+    font-weight: 400;
+    margin-top: -10px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.col {
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.col img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+.humidity,
+.wind {
+    margin-top: -20px;
+    font-size: 28px;
+}
+
+/* Add this to your CSS file */
+footer {
+    background-color: #1e202b;
+    color: #fff;
+}
+
+.subscribe-form {
+    display: flex;
+    gap: 10px;
+}
+
+.subscribe-form input {
+    background-color: #262936;
+    border: none;
+    color: #fff;
+    padding: 10px 15px;
+    flex-grow: 1;
+}
+
+.subscribe-form input::placeholder {
+    color: #666;
+}
+
+.subscribe-form button {
+    background-color: #009ad8;
+    border: none;
+    padding: 10px 30px;
+    transition: background-color 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #007ab0;
+}
+
+.social-links a {
+    color: #009ad8;
+    font-size: 18px;
+    margin-left: 15px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #007ab0;
+}
+
+.copyright {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Add this to your CSS file */
+.navbar {
+    background-color: #1e202b;
+    padding: 20px 0;
+}
+
+.navbar-brand {
+    text-decoration: none;
+}
+
+.navbar-brand h1 {
+    color: #fff;
+    font-size: 24px;
+    margin: 0;
+}
+
+.navbar-brand small {
+    color: #009ad8;
+    font-size: 12px;
+}
+
+.navbar-nav .nav-link {
+    color: #fff;
+    padding: 5px 15px;
+    margin: 0 5px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #fff;
+    background-color: #009ad8;
+}
+
+.navbar-nav .nav-link.active {
+    color: #fff;
+    background-color: #009ad8;
+}
+
+/* For mobile hamburger menu */
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-toggler-icon {
+    background-image: url("./im");
+}
+
+@media (max-width: 991px) {
+    .navbar-nav {
+        padding: 15px 0;
+    }
+
+    .navbar-nav .nav-link {
+        margin: 5px 0;
+    }
+}
